@@ -3,8 +3,8 @@
 	<extension_code>teemip-dhcp-mgmt</extension_code>
 	<company>TeemIp</company>
 	<author><![CDATA[Christophe Naud]]></author>
-	<label><![CDATA[TeemIp DHCP Management]]></label>
-	<description><![CDATA[TeemIp extension to manage DHCP options]]></description>
+	<label><![CDATA[teemIP DHCP Management]]></label>
+	<description><![CDATA[teemIP extension to manage DHCP options]]></description>
 	<version>3.1.2</version>
 	<release_date>2026-05-04</release_date>
 	<version_description><![CDATA[Enhancements from 3.1.1: See Wiki at https://wiki.teemip.net/doku.php?id=extensions:teemip-dhcp-mgmt]]></version_description>
